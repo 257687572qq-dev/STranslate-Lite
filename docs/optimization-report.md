@@ -91,4 +91,4 @@
 powershell -File D:\桌面\STranslate-Custom\scripts\build-lite.ps1 -Dotnet D:\Apps\dotnet-sdk\dotnet.exe -Version 1.0.0
 ```
 
-产物：`D:\桌面\STranslate-Custom\dist\STranslate-1.0.0-Portable-Lite-win-x64.zip`（SHA256 见交付说明）；本地独立安装：`D:\Apps\STranslate`（便携配置在 `PortableConfig`）。
+产物：`D:\桌面\STranslate-Custom\dist\STranslate-Lite-v1.0.0-win-x64.zip`（SHA256 见交付说明）；本地独立安装：`D:\Apps\STranslate`（便携配置在 `PortableConfig`）。

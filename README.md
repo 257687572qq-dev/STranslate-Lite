@@ -1,9 +1,9 @@
-# STranslate 轻量便携版 v1.0.0（Portable Lite）
+# STranslate 桌面快捷翻译器 v1.0.0
 
-**Windows 桌面翻译 + OCR 工具 · 解压即用 · 极简、极速、纯便携**  
+**STranslate-Lite · Windows 桌面翻译 + OCR 工具 · 解压即用 · 极简、极速、纯便携**  
 当前版本：**v1.0.0**
 
-STranslate 轻量便携版是一个面向 Windows 的即用型翻译与文字识别工具：输入文字、选中文本或框选屏幕区域，即可用大模型或 OCR 完成翻译。本分支聚焦三个目标：
+STranslate 桌面快捷翻译器（项目/仓库名 **STranslate-Lite**）是一个面向 Windows 的即用型翻译与文字识别工具：输入文字、选中文本或框选屏幕区域，即可用大模型或 OCR 完成翻译。本分支聚焦三个目标：
 
 - **便携**：绿色免安装，配置与历史保存在程序目录的 `PortableConfig`，删掉文件夹即卸载，不写系统目录、不写注册表。
 - **轻量**：预装插件 21 → 2（只保留 OpenAI 兼容翻译与 Windows 内置 OCR），发布包 16.20 MB，解压后 23.39 MB（官方完整版约 85 MB）。
@@ -25,11 +25,11 @@ STranslate 轻量便携版是一个面向 Windows 的即用型翻译与文字识
 
 ## 下载与校验
 
-前往 [Releases](https://github.com/257687572qq-dev/STranslate-Portable-Lite/releases/latest) 下载：
+前往 [Releases](https://github.com/257687572qq-dev/STranslate-Lite/releases/latest) 下载：
 
 | 文件 | 大小 | SHA256 |
 | --- | --- | --- |
-| `STranslate-1.0.0-Portable-Lite-win-x64.zip` | 16.21 MB | `E619A007003E7C0F2798D51FCFE068124A9FC10113259CB440999FD9D3EA310F` |
+| `STranslate-Lite-v1.0.0-win-x64.zip` | 16.21 MB | `13D0994A6E5454316C544F20B4E08DE88902F3B8F02A4047C05329D60316BEBA` |
 
 压缩包内包含完整可运行程序、`LICENSE`、`README.txt`、`docs/`（优化规划、实测报告、补丁），以及**空的** `PortableConfig` 目录。**不包含任何用户配置、历史记录或 API Key**。
 
@@ -42,7 +42,7 @@ STranslate 轻量便携版是一个面向 Windows 的即用型翻译与文字识
 
 ## 快速开始
 
-1. 解压 `STranslate-1.0.0-Portable-Lite-win-x64.zip` 到任意目录。
+1. 解压 `STranslate-Lite-v1.0.0-win-x64.zip` 到任意目录。
 2. 运行 `STranslate.exe`（首次启动会最小化到托盘；按 `Alt + G` 打开主窗口）。
 3. 托盘图标右键 → **设置 → 翻译服务 → DeepSeek**，填入你的 DeepSeek API Key（[platform.deepseek.com](https://platform.deepseek.com) 获取）。
 4. 完成。按 `Alt + S` 框选屏幕文字即可截图翻译；`Alt + D` 划词翻译；输入框有文字时底部工具栏末尾的垃圾桶按钮可一键清空。
@@ -51,7 +51,7 @@ STranslate 轻量便携版是一个面向 Windows 的即用型翻译与文字识
 
 ## 版本说明
 
-- 本项目使用独立版本号：**v1.0.0**（首个正式发布）。
+- 项目名称：**STranslate 桌面快捷翻译器**（仓库/简称：**STranslate-Lite**）；本项目使用独立版本号：**v1.0.0**（首个正式发布）。
 - 代码基线/对比对象为上游 STranslate v2.0.12（见文末「基于 STranslate 项目开发」）。
 
 ## 相对上游的优化

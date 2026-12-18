@@ -1,4 +1,4 @@
-STranslate v1.0.0 轻量便携版（Portable Lite · 输入框一键清空 + Windows 内置 OCR）
+STranslate 桌面快捷翻译器 v1.0.0（STranslate-Lite · 输入框一键清空 + Windows 内置 OCR）
 =====================================================================
 基于 STranslate v2.0.12 源码修改（MIT License, Copyright (c) 2022 zggsong），非官方版本。
 上游项目：https://github.com/STranslate/STranslate
