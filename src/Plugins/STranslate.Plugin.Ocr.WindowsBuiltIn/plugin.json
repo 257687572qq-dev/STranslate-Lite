@@ -1,0 +1,10 @@
+{
+  "PluginID": "d3f6a8c2e4b14f7a9c5d8e2b6a1f0c3e",
+  "Name": "Windows OCR (Built-in)",
+  "Description": "Lightweight offline OCR powered by Windows.Media.Ocr for STranslate",
+  "Author": "257687572qq-dev",
+  "Version": "1.0.0",
+  "Website": "https://github.com/257687572qq-dev",
+  "ExecuteFileName": "STranslate.Plugin.Ocr.WindowsBuiltIn.dll",
+  "IconPath": "icon.png"
+}

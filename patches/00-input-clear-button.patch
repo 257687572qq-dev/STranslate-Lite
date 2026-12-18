@@ -1,0 +1,58 @@
+--- a/src/STranslate/Controls/InputControl.cs
++++ b/src/STranslate/Controls/InputControl.cs
+@@ -321,6 +321,18 @@
+             typeof(ICommand),
+             typeof(InputControl));
+ 
++    public ICommand? ClearCommand
++    {
++        get => (ICommand?)GetValue(ClearCommandProperty);
++        set => SetValue(ClearCommandProperty, value);
++    }
++
++    public static readonly DependencyProperty ClearCommandProperty =
++        DependencyProperty.Register(
++            nameof(ClearCommand),
++            typeof(ICommand),
++            typeof(InputControl));
++
+     public ICommand? SelectIdentifiedLanguageCommand
+     {
+         get => (ICommand?)GetValue(SelectIdentifiedLanguageCommandProperty);
+--- a/src/STranslate/Controls/InputControl.xaml
++++ b/src/STranslate/Controls/InputControl.xaml
+@@ -208,6 +208,11 @@
+                                     Icon="{x:Static ui:FluentSystemIcons.Spacebar_24_Regular}"
+                                     ToolTip="{DynamicResource RemoveSpace}"
+                                     Visibility="{Binding RelativeSource={RelativeSource Mode=TemplatedParent}, Path=Text, Converter={cnvt:EqualToVisibilityInverseConverter}}" />
++                                <control:IconButton
++                                    Command="{TemplateBinding ClearCommand}"
++                                    Icon="{x:Static ui:FluentSystemIcons.Delete_24_Regular}"
++                                    ToolTip="{DynamicResource Clear}"
++                                    Visibility="{Binding RelativeSource={RelativeSource Mode=TemplatedParent}, Path=Text, Converter={cnvt:EqualToVisibilityInverseConverter}}" />
+ 
+                                 <ui:ProgressRing
+                                     Width="{DynamicResource STControlFontSize16}"
+--- a/src/STranslate/Views/MainWindow.xaml
++++ b/src/STranslate/Views/MainWindow.xaml
+@@ -133,6 +133,7 @@
+                 <control:InputControl
+                     x:Name="PART_Input"
+                     Margin="0,0,10,10"
++                    ClearCommand="{Binding InputClearCommand}"
+                     CopyCommand="{Binding CopyCommand}"
+                     CurrentFontSize="{Binding Settings.FontSize}"
+                     ExecuteCommand="{Binding TranslateCommand}"
+--- a/src/SolutionAssemblyInfo.cs
++++ b/src/SolutionAssemblyInfo.cs
+@@ -17,7 +17,7 @@
+ [assembly: AssemblyTrademark("")]
+ [assembly: AssemblyCulture("")]
+ [assembly: ComVisible(false)]
+-[assembly: AssemblyVersion("1.0.0")]
+-[assembly: AssemblyFileVersion("1.0.0")]
+-[assembly: AssemblyInformationalVersion("1.0.0")]
++[assembly: AssemblyVersion("2.0.12")]
++[assembly: AssemblyFileVersion("2.0.12")]
++[assembly: AssemblyInformationalVersion("2.0.12")]
+ [assembly: InternalsVisibleTo("STranslate.Tests")]

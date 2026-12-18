@@ -1,0 +1,15 @@
+--- a/src/STranslate/App.xaml.cs
++++ b/src/STranslate/App.xaml.cs
+@@ -351,10 +351,8 @@
+         if (!SingleInstance<App>.InitializeAsFirstInstance())
+             return;
+ 
+-        VelopackApp
+-            .Build()
+-            .OnAfterUpdateFastCallback(_ => TryGetPortableConfig())
+-            .Run();
++        // 自定义独立版：不接入 Velopack 启动钩子/更新，避免在 %LOCALAPPDATA%\velopack 下产生日志，
++        // 也避免受官方更新流程影响。更新相关服务保留但不会自动运行（AutoCheckUpdate=false）。
+ 
+         if (NeedAdmin())
+         {
