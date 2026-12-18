@@ -1,6 +1,7 @@
-# STranslate 轻量便携版（Portable Lite）
+# STranslate 轻量便携版 v1.0.0（Portable Lite）
 
-**Windows 桌面翻译 + OCR 工具 · 解压即用 · 极简、极速、纯便携**
+**Windows 桌面翻译 + OCR 工具 · 解压即用 · 极简、极速、纯便携**  
+当前版本：**v1.0.0**
 
 STranslate 轻量便携版是一个面向 Windows 的即用型翻译与文字识别工具：输入文字、选中文本或框选屏幕区域，即可用大模型或 OCR 完成翻译。本分支聚焦三个目标：
 
@@ -28,7 +29,7 @@ STranslate 轻量便携版是一个面向 Windows 的即用型翻译与文字识
 
 | 文件 | 大小 | SHA256 |
 | --- | --- | --- |
-| `STranslate-2.0.12-Portable-Lite-win-x64.zip` | 16.20 MB | `88888511F8DA953D94F3A96774C4930DB35379F65BE900BBC9B39E20ABAE57A4` |
+| `STranslate-1.0.0-Portable-Lite-win-x64.zip` | 16.21 MB | `E619A007003E7C0F2798D51FCFE068124A9FC10113259CB440999FD9D3EA310F` |
 
 压缩包内包含完整可运行程序、`LICENSE`、`README.txt`、`docs/`（优化规划、实测报告、补丁），以及**空的** `PortableConfig` 目录。**不包含任何用户配置、历史记录或 API Key**。
 
@@ -41,12 +42,17 @@ STranslate 轻量便携版是一个面向 Windows 的即用型翻译与文字识
 
 ## 快速开始
 
-1. 解压 `STranslate-2.0.12-Portable-Lite-win-x64.zip` 到任意目录。
+1. 解压 `STranslate-1.0.0-Portable-Lite-win-x64.zip` 到任意目录。
 2. 运行 `STranslate.exe`（首次启动会最小化到托盘；按 `Alt + G` 打开主窗口）。
 3. 托盘图标右键 → **设置 → 翻译服务 → DeepSeek**，填入你的 DeepSeek API Key（[platform.deepseek.com](https://platform.deepseek.com) 获取）。
 4. 完成。按 `Alt + S` 框选屏幕文字即可截图翻译；`Alt + D` 划词翻译；输入框有文字时底部工具栏末尾的垃圾桶按钮可一键清空。
 
 > 配置文件均保存在程序目录 `PortableConfig\` 下（`Settings\`、`Cache\history.db`、`Logs\` 等）。换机器时连同整个程序目录一起拷贝即可迁移；分享程序前请删除 `PortableConfig` 内的个人配置与 API Key。
+
+## 版本说明
+
+- 本项目使用独立版本号：**v1.0.0**（首个正式发布）。
+- 代码基线/对比对象为上游 STranslate v2.0.12（见文末「基于 STranslate 项目开发」）。
 
 ## 相对上游的优化
 
@@ -77,7 +83,7 @@ STranslate 轻量便携版是一个面向 Windows 的即用型翻译与文字识
 需要 .NET 10 SDK（x64），在仓库根目录运行：
 
 ```powershell
-.\scripts\build-lite.ps1 -Dotnet <你的 dotnet.exe 路径> -Version 2.0.12
+.\scripts\build-lite.ps1 -Dotnet <你的 dotnet.exe 路径> -Version 1.0.0
 ```
 
 脚本会编译主程序与两个插件、按白名单组装 Lite 目录（不含用户配置）、生成 zip 并输出 SHA256。所有改动也以补丁形式保留在 `patches/`（`00-input-clear-button`、`01-lightweight-windows-ocr`、`02-remove-velopack-startup-hook`），可依次重放到上游 v2.0.12 源码。

@@ -1,6 +1,6 @@
 param(
     [string]$Dotnet = 'D:\Apps\dotnet-sdk\dotnet.exe',
-    [string]$Version = '2.0.12',
+    [string]$Version = '1.0.0',
     [string]$OutputZip = ''
 )
 
@@ -8,7 +8,7 @@ $ErrorActionPreference = 'Stop'
 $repo = Split-Path -Parent $PSScriptRoot
 $src = Join-Path $repo 'src'
 if (-not (Test-Path $Dotnet)) { throw "dotnet SDK not found: $Dotnet" }
-if (-not $OutputZip) { $OutputZip = Join-Path $repo 'dist\STranslate-2.0.12-Portable-Lite-win-x64.zip' }
+if (-not $OutputZip) { $OutputZip = Join-Path $repo ("dist\STranslate-$Version-Portable-Lite-win-x64.zip") }
 $outDir = Split-Path -Parent $OutputZip
 New-Item -ItemType Directory -Path $outDir -Force | Out-Null
 $env:DOTNET_CLI_TELEMETRY_OPTOUT = '1'

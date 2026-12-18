@@ -1,6 +1,6 @@
 # STranslate 自定义版：优化重构交付报告
 
-日期：2026-12-18　基线：STranslate v2.0.12（MIT）+ 输入框一键清空补丁　平台：Windows x64（.NET 10.0.16）
+日期：2026-12-18　本项目版本：**v1.0.0**（独立版本号）　基线：上游 STranslate v2.0.12（MIT）+ 输入框一键清空补丁　平台：Windows x64（.NET 10.0.16）
 
 ## 1. 交付摘要
 
@@ -22,7 +22,7 @@
 
 ### 2.1 保留的既有改动（patch 00）
 - `Controls/InputControl.cs|.xaml`、`Views/MainWindow.xaml`：输入框有内容时显示「清空」按钮，绑定 `InputClearCommand`。
-- `SolutionAssemblyInfo.cs`：版本号对齐 2.0.12。
+- `SolutionAssemblyInfo.cs`：保持 1.0.0 —— 即本项目独立发布版本号 **v1.0.0**（上游对比基线仍为 v2.0.12）。
 
 ### 2.2 本次轻量化/极速化改动（patch 01）
 - **新增插件 `src/Plugins/STranslate.Plugin.Ocr.WindowsBuiltIn/`**（`Main.cs`、`plugin.json`、`.csproj`、`icon.png`）：
@@ -88,7 +88,7 @@
 # 源码已包含全部改动：D:\桌面\STranslate-Custom
 # patches/00-input-clear-button.patch、01-lightweight-windows-ocr.patch、02-remove-velopack-startup-hook.patch
 # 可依次重放到上游 v2.0.12
-powershell -File D:\桌面\STranslate-Custom\scripts\build-lite.ps1 -Dotnet D:\Apps\dotnet-sdk\dotnet.exe -Version 2.0.12
+powershell -File D:\桌面\STranslate-Custom\scripts\build-lite.ps1 -Dotnet D:\Apps\dotnet-sdk\dotnet.exe -Version 1.0.0
 ```
 
-产物：`D:\桌面\STranslate-Custom\dist\STranslate-2.0.12-Portable-Lite-win-x64.zip`（SHA256 见交付说明）；本地独立安装：`D:\Apps\STranslate`（便携配置在 `PortableConfig`）。
+产物：`D:\桌面\STranslate-Custom\dist\STranslate-1.0.0-Portable-Lite-win-x64.zip`（SHA256 见交付说明）；本地独立安装：`D:\Apps\STranslate`（便携配置在 `PortableConfig`）。

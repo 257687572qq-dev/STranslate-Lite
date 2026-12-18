@@ -1,11 +1,11 @@
-STranslate 2.0.12 轻量便携版（Portable Lite · 输入框一键清空 + Windows 内置 OCR）
+STranslate v1.0.0 轻量便携版（Portable Lite · 输入框一键清空 + Windows 内置 OCR）
 =====================================================================
 基于 STranslate v2.0.12 源码修改（MIT License, Copyright (c) 2022 zggsong），非官方版本。
 上游项目：https://github.com/STranslate/STranslate
 
 本版特点（便携 · 轻量 · 极速）
 1. 极简预装：只带 2 个插件 —— OpenAI 兼容翻译（用于 DeepSeek）与 Windows OCR (Built-in)（新开发）。
-2. 体积轻量：解压后约 23 MB（完整版官方 2.0.12 约 85 MB；原微信 OCR 插件 61 MB 已移除）。
+2. 体积轻量：解压后约 23 MB（上游完整版约 85 MB；原微信 OCR 插件 61 MB 已移除）。
 3. OCR 使用 Windows 系统内置引擎（Windows.Media.Ocr），进程内运行、离线、无需 API Key、无附加二进制。
 4. 输入框有内容时，底部工具栏末尾出现垃圾桶图标「清空」按钮，一键清空输入并重置翻译状态。
 5. 便携模式：配置写入程序目录 PortableConfig。本压缩包不含任何配置、历史记录或 API Key。
